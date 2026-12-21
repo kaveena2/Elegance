@@ -20,7 +20,7 @@ body {
 
 .logo {
     font-size: 29px;
-    color: #765B50;
+    color: #737650;
     letter-spacing: 3px;
 }
 
@@ -151,7 +151,7 @@ body {
 
 .dress-section h2 {
     font-size: 35px;
-    color: #765B50;
+    color: #b2232d;
     margin-bottom: 15px;
 }
 
@@ -209,7 +209,7 @@ body {
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 768px) {
+@media (max-width: 765px) {
 
     .navbar {
         flex-direction: column;
