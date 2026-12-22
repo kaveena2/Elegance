@@ -38,7 +38,7 @@ body {
 
 
 .hero {
-    height: 500px;
+    height: 400px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -48,7 +48,7 @@ body {
 
 .hero-content h2 {
     font-size: 50px;
-    color: #765B50;
+    color: #645076;
     margin-bottom: 20px;
 }
 
